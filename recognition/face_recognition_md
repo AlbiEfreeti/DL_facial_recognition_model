@@ -1,0 +1,29 @@
+#Face Recognition Project
+
+last edit 8/3/2026 15:14
+
+##Project Summary
+
+Python based facial recognition system with laptop webcam input using
+opencv python lib. Modern Deep learning model is used, powered by Insight Face
+framework, RetinaFace for accurate face detection.
+
+exit appliaction pressing q key.
+
+activate venv in cmd: venv\Scripts\activate   
+create venv after cloning project: py -m venv venv  
+
+##Technologies used
+
+Python
+OpenCV : Webcam access and image display
+Insight Face : Deep LEarning framework for face analysis
+Retina Face: Face detection model used by Insight Face
+ONNX Runtime : Executes pretrained neural network models
+NumPy : numerical stuff
+
+##Structure
+
+main.py : initializes webcam, processes frames and displays results
+detector.py: loads insight face (class) model and does detection
+
