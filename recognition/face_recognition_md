@@ -10,8 +10,11 @@ framework, RetinaFace for accurate face detection.
 
 exit appliaction pressing q key.
 
-activate venv in cmd: venv\Scripts\activate   
+activate venv in cmd: venv\Scripts\activate.bat   
 create venv after cloning project: py -m venv venv  
+
+BUG: cv2 import in virtual environment IDK why, write: pip install opencv-python
+rest of installs just, when in venv: pip install -r requirements
 
 ##Technologies used
 
@@ -27,3 +30,5 @@ NumPy : numerical stuff
 main.py : initializes webcam, processes frames and displays results
 detector.py: loads insight face (class) model and does detection
 
+NEW: using python packages with __init__.py to facilitate file recognition
+Run inidivual main.py with: py -m recognition.main
